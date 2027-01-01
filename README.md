@@ -3,8 +3,8 @@
 ### 저장소 안내
 - [CodingTest](https://github.com/abc1179/CodingTest)
 - [CodingTest-STUDY](https://github.com/abc1179/CodingTest-STUDY)
+### 참고
 - [코딩테스트 시행일지](https://github.com/abc1179/abc1179/blob/main/%EC%BD%94%EB%94%A9%ED%85%8C%EC%8A%A4%ED%8A%B8%20%EC%8B%9C%ED%96%89%EC%9D%BC%EC%A7%80.md)
-
 ### 테스트용
 아래 내용은 테스트를 위해 추가한 레이아웃입니다. 향후 수정할 예정입니다.
 
