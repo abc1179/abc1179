@@ -1,8 +1,8 @@
 ## 들어가는 말
 매일 코딩테스트를 커밋하는 것을 목표로 공부하고 있습니다. Python을 중심으로 SQL과 C, JAVA를 공부할 계획입니다. 현재(27.01.01)를 기준으로 진행 중인 프로젝트는 없지만, 차근차근 추진해 나갈 예정입니다.
 ### 저장소 안내
-- [CodingTest](https://github.com/abc1179/CodingTest)
-- [CodingTest-STUDY](https://github.com/abc1179/CodingTest-STUDY)
+- [CodingTest](https://github.com/abc1179/CodingTest): 코딩테스트 문제해결 기록
+- [CodingTest-STUDY](https://github.com/abc1179/CodingTest-STUDY): 코딩테스트 학습 기록
 ### 참고
 - [코딩테스트 시행일지](https://github.com/abc1179/abc1179/blob/main/%EC%BD%94%EB%94%A9%ED%85%8C%EC%8A%A4%ED%8A%B8%20%EC%8B%9C%ED%96%89%EC%9D%BC%EC%A7%80.md)
 ### 테스트용
