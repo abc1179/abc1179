@@ -13,6 +13,6 @@
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?abc1179=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub stats](https://github-stats-extended.vercel.app/api?username=abc1179)](https://github.com/stats-organization/github-stats-extended)
 
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=abc1179&layout=compact)
