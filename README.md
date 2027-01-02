@@ -5,8 +5,10 @@
 - [CodingTest-STUDY](https://github.com/abc1179/CodingTest-STUDY): 코딩테스트 학습 기록
 ### 참고
 - [코딩테스트 시행일지](https://github.com/abc1179/abc1179/blob/main/%EC%BD%94%EB%94%A9%ED%85%8C%EC%8A%A4%ED%8A%B8%20%EC%8B%9C%ED%96%89%EC%9D%BC%EC%A7%80.md)
+
 [![GitHub stats](https://github-stats-extended.vercel.app/api?username=abc1179)](https://github.com/stats-organization/github-stats-extended)
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=abc1179&layout=compact)
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
